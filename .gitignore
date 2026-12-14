@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+release
+coverage
+playwright-report
+test-results
+blob-report
+.lighthouseci
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log

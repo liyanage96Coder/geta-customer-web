@@ -1,0 +1,2 @@
+Your order is on the way
+{{#tracked}}{{riderName}} from Geta Delivery is bringing your order from {{storeName}}. Track it live.{{/tracked}}{{^tracked}}{{storeName}} is on the way with your order.{{/tracked}}

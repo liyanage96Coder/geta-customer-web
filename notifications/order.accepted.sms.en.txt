@@ -1,0 +1,1 @@
+Geta: {{storeName}} accepted order {{orderNumber}}. About {{etaMinutes}} min. Track it in the Geta app or at {{appHost}}/orders

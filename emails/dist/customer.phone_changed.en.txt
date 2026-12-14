@@ -1,0 +1,16 @@
+geta
+
+
+Your Geta number was changed
+
+Hi {{firstName}}, the mobile number on your Geta account changed from {{oldPhone}} to {{newPhone}} on {{changedAt}}, Sri Lanka time.
+
+From now on, sign in with the new number. Your orders, bookings, addresses and saved cards are unchanged.
+
+If you did not make this change, sign out everywhere from your account and call Geta support on {{supportPhone}}.
+
+Review your account {{appUrl}}/account
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

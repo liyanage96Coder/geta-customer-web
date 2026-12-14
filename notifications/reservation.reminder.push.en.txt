@@ -1,0 +1,2 @@
+Your table at {{storeName}} is {{when}}
+Party of {{partySize}} at {{time}} SLST. Show code {{code}} when you arrive.

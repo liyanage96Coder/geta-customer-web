@@ -1,0 +1,609 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`snapshots > customer.new_device_signin email (default) 2`] = `
+"Subject: New sign-in to your Geta account
+
+geta
+
+
+New sign-in to your account
+
+Hi Nimali, your Geta account was just used to sign in on a new device.
+
+Device  Chrome on Windows
+
+When  7:42 pm, Tue 25 Nov (Sri Lanka time)
+
+If this was you, there is nothing to do.
+
+If it was not you, open your account and choose Sign out everywhere. Every device will need a new code sent to your number.
+
+Sign out everywhere https://geta.com/account
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > customer.new_device_signin push (default) 1`] = `
+"New sign-in to Geta
+Chrome on Windows signed in at 7:42 pm, Tue 25 Nov SLST. Not you? Open Account and choose Sign out everywhere."
+`;
+
+exports[`snapshots > customer.otp sms (default) 1`] = `
+"482913 is your Geta code. It expires in 5 minutes. Never share this code with anyone, not even Geta.
+
+@geta.com #482913"
+`;
+
+exports[`snapshots > customer.phone_changed email (default) 2`] = `
+"Subject: Your Geta number was changed
+
+geta
+
+
+Your Geta number was changed
+
+Hi Nimali, the mobile number on your Geta account changed from +94 77 123 4567 to +94 77 999 8888 on 7:42 pm, Tue 25 Nov, Sri Lanka time.
+
+From now on, sign in with the new number. Your orders, bookings, addresses and saved cards are unchanged.
+
+If you did not make this change, sign out everywhere from your account and call Geta support on +94 11 200 0000.
+
+Review your account https://geta.com/account
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > customer.phone_changed sms (default) 1`] = `"Geta: your account number was changed to +94 77 *** 8888 on 7:42 pm, Tue 25 Nov SLST. Not you? Call Geta on +94 11 200 0000."`;
+
+exports[`snapshots > customer.welcome email (default) 2`] = `
+"Subject: Welcome to Geta, Nimali
+
+geta
+
+
+Welcome to Geta, Nimali
+
+Your mobile number, +94 77 123 4567, is your Geta account. There is no password: we send a one-time code whenever you sign in on a new device.
+
+Order from markets and restaurants near you, track your delivery live, and book a table. Stores on Geta pay a flat monthly subscription, not a commission on what you buy, so there is no service fee on your basket.
+
+When a store uses Geta Delivery, the delivery fee goes to your rider in full. When a store delivers itself, it charges its own flat fee.
+
+Start an order https://geta.com
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.accepted push (default) 1`] = `
+"Cafe Shaze accepted your order
+Order GT-48213 should be with you in about 35 min."
+`;
+
+exports[`snapshots > order.accepted sms (default) 1`] = `"Geta: Cafe Shaze accepted order GT-48213. About 35 min. Track it in the Geta app or at geta.com/orders"`;
+
+exports[`snapshots > order.cancelled email (byStore) 2`] = `
+"Subject: Order GT-48213 was cancelled
+
+geta
+
+
+Order GT-48213 was cancelled
+
+
+
+Your order from Cafe Shaze was cancelled by Cafe Shaze at 7:47 pm, Tue 25 Nov, Sri Lanka time.
+
+
+
+You were not charged for this order.
+
+
+
+View the order https://geta.com/orders/7b0c2f4e-3d1a-4e7e-9f1a-2c3b4d5e6f70
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.cancelled email (default) 2`] = `
+"Subject: Order GT-48213 was cancelled
+
+geta
+
+
+Order GT-48213 was cancelled
+
+
+
+You cancelled your order from Cafe Shaze at 7:44 pm, Tue 25 Nov, Sri Lanka time.
+
+
+
+We have started a refund of Rs 4,230 to Visa ending 4242. We will email you again when it is done.
+
+
+
+View the order https://geta.com/orders/7b0c2f4e-3d1a-4e7e-9f1a-2c3b4d5e6f70
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.cancelled push (byStore) 1`] = `
+"Order GT-48213 cancelled
+Cafe Shaze cancelled your order. You were not charged."
+`;
+
+exports[`snapshots > order.cancelled push (default) 1`] = `
+"Order GT-48213 cancelled
+You cancelled your order from Cafe Shaze. A refund of Rs 4,230 has started."
+`;
+
+exports[`snapshots > order.delivered email (default) 2`] = `
+"Subject: Delivered: your order from Cafe Shaze
+
+geta
+
+
+Your order was delivered
+
+Order GT-48213 from Cafe Shaze was delivered at 8:20 pm, Tue 25 Nov, Sri Lanka time. Enjoy!
+
+How did it go? A quick rating of the store and the delivery helps other customers and helps Cafe Shaze improve.
+
+Rate your order https://geta.com/orders/7b0c2f4e-3d1a-4e7e-9f1a-2c3b4d5e6f70
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.delivered push (default) 1`] = `
+"Delivered. Enjoy!
+How was Cafe Shaze? Tap to rate your order."
+`;
+
+exports[`snapshots > order.out_for_delivery push (default) 1`] = `
+"Your order is on the way
+Kasun from Geta Delivery is bringing your order from Cafe Shaze. Track it live."
+`;
+
+exports[`snapshots > order.out_for_delivery push (inHouse) 1`] = `
+"Your order is on the way
+Keells Thimbirigasyaya is on the way with your order."
+`;
+
+exports[`snapshots > order.ready_for_pickup push (default) 1`] = `
+"Ready for pickup at Cafe Shaze
+Show collection code 7314 at the counter."
+`;
+
+exports[`snapshots > order.ready_for_pickup sms (default) 1`] = `"Geta: order GT-48213 is ready at Cafe Shaze. Collection code 7314."`;
+
+exports[`snapshots > order.receipt email (default) 2`] = `
+"Subject: Your Geta receipt · GT-48213
+
+geta
+
+
+Your receipt from Cafe Shaze
+
+Order GT-48213 · placed 7:42 pm, Tue 25 Nov, Sri Lanka time
+
+
+
+2 × Lamprais  Rs 3,700
+Extra egg
+
+
+
+1 × Iced Milo
+
+
+
+----------------------------------------
+
+Subtotal  Rs 4,350
+
+
+
+10% off Lamprais  −Rs 370
+
+
+
+Delivery  Rs 250
+
+
+
+Service fee  None
+
+----------------------------------------
+
+Total  Rs 4,230
+
+Paid with  Visa ending 4242
+
+
+
+Delivered to  Home · 42 Flower Road, Colombo 7
+
+Delivery by  Geta Delivery
+
+
+
+
+
+The delivery fee goes to your Geta Delivery rider in full.
+
+
+
+View your order https://geta.com/orders/7b0c2f4e-3d1a-4e7e-9f1a-2c3b4d5e6f70
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.receipt email (inHouse) 2`] = `
+"Subject: Your Geta receipt · GT-48213
+
+geta
+
+
+Your receipt from Keells Thimbirigasyaya
+
+Order GT-48213 · placed 7:42 pm, Tue 25 Nov, Sri Lanka time
+
+
+
+1.5 kg × Red rice
+
+
+
+----------------------------------------
+
+Subtotal  Rs 540
+
+
+
+Delivery  Rs 200
+
+
+
+Service fee  None
+
+----------------------------------------
+
+Total  Rs 740
+
+Paid with  Cash on delivery
+
+
+
+Delivered to  Home · 42 Flower Road, Colombo 7
+
+Delivery by  Keells Thimbirigasyaya
+
+
+
+
+
+Keells Thimbirigasyaya delivers this order itself and sets its own delivery fee.
+
+
+
+View your order https://geta.com/orders/7b0c2f4e-3d1a-4e7e-9f1a-2c3b4d5e6f70
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.receipt email (pickup) 2`] = `
+"Subject: Your Geta receipt · GT-48213
+
+geta
+
+
+Your receipt from Cafe Shaze
+
+Order GT-48213 · placed 7:42 pm, Tue 25 Nov, Sri Lanka time
+
+
+
+1 × Chicken kottu  Rs 1,450
+Spicy
+
+
+
+----------------------------------------
+
+Subtotal  Rs 1,450
+
+
+
+Service fee  None
+
+----------------------------------------
+
+Total  Rs 1,450
+
+Paid with  Mastercard ending 4444
+
+
+
+Pickup at  Cafe Shaze
+
+
+
+
+
+View your order https://geta.com/orders/7b0c2f4e-3d1a-4e7e-9f1a-2c3b4d5e6f70
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.refunded email (default) 2`] = `
+"Subject: Your refund of Rs 4,230 is done
+
+geta
+
+
+Your refund is done
+
+We refunded Rs 4,230 for order GT-48213 from Cafe Shaze.
+
+Amount  Rs 4,230
+
+Refunded to  Visa ending 4242
+
+When  8:42 pm, Tue 25 Nov (Sri Lanka time)
+
+Your bank decides when the money shows on your statement.
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.rejected_by_store email (default) 2`] = `
+"Subject: Cafe Shaze could not take your order
+
+geta
+
+
+Cafe Shaze could not take your order
+
+Sorry, Nimali. Order GT-48213 was declined by the store.
+
+Reason  Kitchen is closing early today
+
+
+
+We have started a refund of Rs 4,230 to Visa ending 4242. We will email you again when it is done.
+
+
+
+Find another store https://geta.com
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.rejected_by_store email (notCharged) 2`] = `
+"Subject: Cafe Shaze could not take your order
+
+geta
+
+
+Cafe Shaze could not take your order
+
+Sorry, Nimali. Order GT-48213 was declined by the store.
+
+Reason  Out of stock
+
+
+
+You were not charged for this order.
+
+
+
+Find another store https://geta.com
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > order.rejected_by_store push (default) 1`] = `
+"Cafe Shaze could not take your order
+Kitchen is closing early today. A refund of Rs 4,230 has started."
+`;
+
+exports[`snapshots > order.rejected_by_store push (notCharged) 1`] = `
+"Cafe Shaze could not take your order
+Out of stock. You were not charged."
+`;
+
+exports[`snapshots > payment.failed email (default) 2`] = `
+"Subject: Your payment to Cafe Shaze did not go through
+
+geta
+
+
+Your payment did not go through
+
+We could not take payment for order GT-48213 from Cafe Shaze. The store has not started on it yet.
+
+Amount  Rs 4,230
+
+Card  Visa ending 4242
+
+Reason  Declined by your bank
+
+No money was taken. You can try again with the same card, another card, or another way to pay.
+
+Try again https://geta.com/orders/7b0c2f4e-3d1a-4e7e-9f1a-2c3b4d5e6f70
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > payment.failed push (default) 1`] = `
+"Payment did not go through
+Order GT-48213 from Cafe Shaze is not paid yet. Tap to try again."
+`;
+
+exports[`snapshots > reservation.cancelled email (byStoreRefunded) 2`] = `
+"Subject: Your booking at Ministry of Crab was cancelled
+
+geta
+
+
+Your booking was cancelled
+
+
+
+Ministry of Crab cancelled your table for 4 on Fri 28 Nov at 7:30 pm, Sri Lanka time.
+
+
+
+Your advance of Rs 2,000 is being refunded to Visa ending 4242.
+
+
+
+Book again https://geta.com/restaurant/ministry-of-crab?tab=reserve
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > reservation.cancelled email (default) 2`] = `
+"Subject: Your booking at Ministry of Crab was cancelled
+
+geta
+
+
+Your booking was cancelled
+
+
+
+You cancelled your table for 4 at Ministry of Crab on Fri 28 Nov at 7:30 pm, Sri Lanka time.
+
+
+
+Your advance of Rs 2,000 was non-refundable and is not returned.
+
+
+
+Book again https://geta.com/restaurant/ministry-of-crab?tab=reserve
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > reservation.cancelled sms (byStoreRefunded) 1`] = `"Geta: your booking at Ministry of Crab on Fri 28 Nov 7:30 pm SLST was cancelled. Your advance Rs 2,000 is being refunded."`;
+
+exports[`snapshots > reservation.cancelled sms (default) 1`] = `"Geta: your booking at Ministry of Crab on Fri 28 Nov 7:30 pm SLST was cancelled. The advance Rs 2,000 was non-refundable."`;
+
+exports[`snapshots > reservation.confirmed email (default) 2`] = `
+"Subject: Booked: table for 4 at Ministry of Crab
+
+geta
+
+
+Your table is booked
+
+Ministry of Crab is expecting you. Show this code when you arrive.
+
+5820
+
+Day  Fri 28 Nov
+
+Time  7:30 pm (Sri Lanka time)
+
+Party  4 people
+
+Table  Table 12, terrace
+
+
+
+Advance paid  Rs 2,000 · Visa ending 4242
+
+
+
+
+
+The advance is non-refundable.
+
+
+
+See your bookings https://geta.com/orders
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > reservation.confirmed email (noAdvance) 2`] = `
+"Subject: Booked: table for 2 at Cafe Shaze
+
+geta
+
+
+Your table is booked
+
+Cafe Shaze is expecting you. Show this code when you arrive.
+
+1946
+
+Day  Tomorrow
+
+Time  1:00 pm (Sri Lanka time)
+
+Party  2 people
+
+Table  Any table
+
+
+
+
+
+See your bookings https://geta.com/orders
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at geta.com/account https://geta.com/account."
+`;
+
+exports[`snapshots > reservation.confirmed sms (default) 1`] = `"Geta: table for 4 at Ministry of Crab, Fri 28 Nov 7:30 pm SLST. Code 5820. Advance Rs 2,000 is non-refundable."`;
+
+exports[`snapshots > reservation.confirmed sms (noAdvance) 1`] = `"Geta: table for 2 at Cafe Shaze, Tomorrow 1:00 pm SLST. Code 1946."`;
+
+exports[`snapshots > reservation.reminder push (default) 1`] = `
+"Your table at Ministry of Crab is tomorrow
+Party of 4 at 7:30 pm SLST. Show code 5820 when you arrive."
+`;
+
+exports[`snapshots > reservation.reminder push (soon) 1`] = `
+"Your table at Ministry of Crab is in 2 hours
+Party of 4 at 7:30 pm SLST. Show code 5820 when you arrive."
+`;
+
+exports[`snapshots > reservation.reminder sms (default) 1`] = `"Geta: reminder, your table for 4 at Ministry of Crab is tomorrow at 7:30 pm SLST. Code 5820."`;
+
+exports[`snapshots > reservation.reminder sms (soon) 1`] = `"Geta: reminder, your table for 4 at Ministry of Crab is in 2 hours at 7:30 pm SLST. Code 5820."`;

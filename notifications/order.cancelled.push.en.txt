@@ -1,0 +1,2 @@
+Order {{orderNumber}} cancelled
+{{#byCustomer}}You cancelled your order from {{storeName}}.{{/byCustomer}}{{^byCustomer}}{{storeName}} cancelled your order.{{/byCustomer}} {{#refundAmount}}A refund of {{refundAmount}} has started.{{/refundAmount}}{{^refundAmount}}You were not charged.{{/refundAmount}}

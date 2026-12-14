@@ -1,0 +1,1 @@
+Geta: your booking at {{storeName}} on {{day}} {{time}} SLST was cancelled.{{#advanceRefunded}} Your advance {{advanceAmount}} is being refunded.{{/advanceRefunded}}{{#advanceKept}} The advance {{advanceAmount}} was non-refundable.{{/advanceKept}}

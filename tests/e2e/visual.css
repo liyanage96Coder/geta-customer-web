@@ -1,0 +1,7 @@
+/* Applied while taking visual screenshots: live, time-based regions whose height or text changes run to run. */
+[data-testid='live-strip'] {
+  display: none !important;
+}
+[data-testid='install-app'] {
+  display: none !important;
+}

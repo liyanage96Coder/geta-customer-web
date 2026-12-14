@@ -1,0 +1,20 @@
+geta
+
+
+Your payment did not go through
+
+We could not take payment for order {{orderNumber}} from {{storeName}}. The store has not started on it yet.
+
+Amount  {{total}}
+
+Card  {{paymentLabel}}
+
+Reason  {{reason}}
+
+No money was taken. You can try again with the same card, another card, or another way to pay.
+
+Try again {{appUrl}}/orders/{{orderId}}
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

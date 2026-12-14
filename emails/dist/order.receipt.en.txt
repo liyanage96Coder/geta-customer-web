@@ -1,0 +1,63 @@
+geta
+
+
+Your receipt from {{storeName}}
+
+Order {{orderNumber}} · placed {{placedAt}}, Sri Lanka time
+
+{{#lines}}
+
+{{qty}} × {{name}}{{#options}}  {{lineTotal}}
+{{options}}{{/options}}
+
+{{/lines}}
+
+----------------------------------------
+
+Subtotal  {{subtotal}}
+
+{{#offers}}
+
+{{label}}  {{amount}}
+
+{{/offers}}{{#isDelivery}}
+
+Delivery  {{deliveryFee}}
+
+{{/isDelivery}}
+
+Service fee  None
+
+----------------------------------------
+
+Total  {{total}}
+
+Paid with  {{paymentLabel}}
+
+{{#isDelivery}}
+
+Delivered to  {{addressLine}}
+
+Delivery by  {{deliveredBy}}
+
+{{/isDelivery}}{{^isDelivery}}
+
+Pickup at  {{storeName}}
+
+{{/isDelivery}}
+
+{{#isDelivery}}{{#tracked}}
+
+The delivery fee goes to your Geta Delivery rider in full.
+
+{{/tracked}}{{^tracked}}
+
+{{storeName}} delivers this order itself and sets its own delivery fee.
+
+{{/tracked}}{{/isDelivery}}
+
+View your order {{appUrl}}/orders/{{orderId}}
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

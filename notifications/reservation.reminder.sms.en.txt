@@ -1,0 +1,1 @@
+Geta: reminder, your table for {{partySize}} at {{storeName}} is {{when}} at {{time}} SLST. Code {{code}}.

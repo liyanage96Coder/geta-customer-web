@@ -1,0 +1,14 @@
+geta
+
+
+Your order was delivered
+
+Order {{orderNumber}} from {{storeName}} was delivered at {{deliveredAt}}, Sri Lanka time. Enjoy!
+
+How did it go? A quick rating of the store and the delivery helps other customers and helps {{storeName}} improve.
+
+Rate your order {{appUrl}}/orders/{{orderId}}
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

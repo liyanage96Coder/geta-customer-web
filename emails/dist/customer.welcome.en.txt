@@ -1,0 +1,16 @@
+geta
+
+
+Welcome to Geta, {{firstName}}
+
+Your mobile number, {{phone}}, is your Geta account. There is no password: we send a one-time code whenever you sign in on a new device.
+
+Order from markets and restaurants near you, track your delivery live, and book a table. Stores on Geta pay a flat monthly subscription, not a commission on what you buy, so there is no service fee on your basket.
+
+When a store uses Geta Delivery, the delivery fee goes to your rider in full. When a store delivers itself, it charges its own flat fee.
+
+Start an order {{appUrl}}
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

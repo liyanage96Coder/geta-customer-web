@@ -1,0 +1,1 @@
+Geta: order {{orderNumber}} is ready at {{storeName}}. Collection code {{code}}.

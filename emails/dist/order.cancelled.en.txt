@@ -1,0 +1,28 @@
+geta
+
+
+Order {{orderNumber}} was cancelled
+
+{{#byCustomer}}
+
+You cancelled your order from {{storeName}} at {{cancelledAt}}, Sri Lanka time.
+
+{{/byCustomer}}{{^byCustomer}}
+
+Your order from {{storeName}} was cancelled by {{cancelledBy}} at {{cancelledAt}}, Sri Lanka time.
+
+{{/byCustomer}}{{#refundAmount}}
+
+We have started a refund of {{refundAmount}} to {{paymentLabel}}. We will email you again when it is done.
+
+{{/refundAmount}}{{^refundAmount}}
+
+You were not charged for this order.
+
+{{/refundAmount}}
+
+View the order {{appUrl}}/orders/{{orderId}}
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

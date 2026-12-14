@@ -1,0 +1,18 @@
+geta
+
+
+Your refund is done
+
+We refunded {{refundAmount}} for order {{orderNumber}} from {{storeName}}.
+
+Amount  {{refundAmount}}
+
+Refunded to  {{paymentLabel}}
+
+When  {{refundedAt}} (Sri Lanka time)
+
+Your bank decides when the money shows on your statement.
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

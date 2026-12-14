@@ -1,0 +1,1 @@
+Geta: table for {{partySize}} at {{storeName}}, {{day}} {{time}} SLST. Code {{code}}.{{#advancePaid}} Advance {{advanceAmount}} is non-refundable.{{/advancePaid}}

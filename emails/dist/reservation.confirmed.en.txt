@@ -1,0 +1,34 @@
+geta
+
+
+Your table is booked
+
+{{storeName}} is expecting you. Show this code when you arrive.
+
+{{code}}
+
+Day  {{day}}
+
+Time  {{time}} (Sri Lanka time)
+
+Party  {{partySize}} people
+
+Table  {{tableLabel}}
+
+{{#advancePaid}}
+
+Advance paid  {{advanceAmount}} · {{paymentLabel}}
+
+{{/advancePaid}}
+
+{{#advancePaid}}
+
+The advance is non-refundable.
+
+{{/advancePaid}}
+
+See your bookings {{appUrl}}/orders
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

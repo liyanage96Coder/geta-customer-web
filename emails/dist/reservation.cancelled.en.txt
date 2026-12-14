@@ -1,0 +1,28 @@
+geta
+
+
+Your booking was cancelled
+
+{{#byCustomer}}
+
+You cancelled your table for {{partySize}} at {{storeName}} on {{day}} at {{time}}, Sri Lanka time.
+
+{{/byCustomer}}{{^byCustomer}}
+
+{{storeName}} cancelled your table for {{partySize}} on {{day}} at {{time}}, Sri Lanka time.
+
+{{/byCustomer}}{{#advanceRefunded}}
+
+Your advance of {{advanceAmount}} is being refunded to {{paymentLabel}}.
+
+{{/advanceRefunded}}{{#advanceKept}}
+
+Your advance of {{advanceAmount}} was non-refundable and is not returned.
+
+{{/advanceKept}}
+
+Book again {{appUrl}}/restaurant/{{storeSlug}}?tab=reserve
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

@@ -1,0 +1,16 @@
+node_modules
+.next
+release
+coverage
+playwright-report
+test-results
+docs/prototype
+pnpm-lock.yaml
+*.md
+openapi
+src/lib/api/schema.d.ts
+public
+.github
+emails/dist
+tests/**/__snapshots__
+.lighthouseci

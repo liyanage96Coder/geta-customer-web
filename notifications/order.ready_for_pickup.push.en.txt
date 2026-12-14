@@ -1,0 +1,2 @@
+Ready for pickup at {{storeName}}
+Show collection code {{code}} at the counter.

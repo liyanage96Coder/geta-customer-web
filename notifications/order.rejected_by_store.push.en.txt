@@ -1,0 +1,2 @@
+{{storeName}} could not take your order
+{{reason}}. {{#refundAmount}}A refund of {{refundAmount}} has started.{{/refundAmount}}{{^refundAmount}}You were not charged.{{/refundAmount}}

@@ -1,0 +1,20 @@
+geta
+
+
+New sign-in to your account
+
+Hi {{firstName}}, your Geta account was just used to sign in on a new device.
+
+Device  {{device}}
+
+When  {{signedInAt}} (Sri Lanka time)
+
+If this was you, there is nothing to do.
+
+If it was not you, open your account and choose Sign out everywhere. Every device will need a new code sent to your number.
+
+Sign out everywhere {{appUrl}}/account
+
+Geta, Colombo, Sri Lanka. Stores on Geta pay a flat monthly subscription, never a commission, so there is no service fee on your basket. All times are Sri Lanka time (SLST, UTC+5:30).
+
+You get this email because you have a Geta account. Manage it at {{appHost}}/account {{appUrl}}/account.

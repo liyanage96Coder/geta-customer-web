@@ -1,0 +1,6 @@
+onlyBuiltDependencies:
+  - esbuild
+  - '@parcel/watcher'
+  - '@swc/core'
+  - sharp
+  - msw

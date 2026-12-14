@@ -1,0 +1,22 @@
+/** TanStack Query keys, in one place so sync events can invalidate precisely. */
+export const qk = {
+  session: ['session'] as const,
+  profile: ['profile'] as const,
+  summary: ['summary'] as const,
+  addresses: ['addresses'] as const,
+  cards: ['cards'] as const,
+  sessions: ['sessions'] as const,
+  wallet: ['wallet'] as const,
+  orders: ['orders'] as const,
+  activeOrders: ['orders', 'active'] as const,
+  allOrders: ['orders', 'all'] as const,
+  order: (id: string) => ['order', id] as const,
+  reservations: ['reservations'] as const,
+  outlets: (lat?: number, lng?: number) => ['outlets', lat ?? null, lng ?? null] as const,
+  outlet: (slug: string) => ['outlet', slug] as const,
+  menu: (id: string) => ['menu', id] as const,
+  offers: ['offers'] as const,
+  search: (q: string) => ['search', q] as const,
+  availability: (outletId: string, date: string, party: number) => ['availability', outletId, date, party] as const,
+  quote: (outletId: string, key: string) => ['quote', outletId, key] as const,
+};

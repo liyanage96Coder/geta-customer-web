@@ -1,0 +1,2 @@
+{{storeName}} accepted your order
+Order {{orderNumber}} should be with you in about {{etaMinutes}} min.

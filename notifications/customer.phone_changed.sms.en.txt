@@ -1,0 +1,1 @@
+Geta: your account number was changed to {{newPhoneMasked}} on {{changedAt}} SLST. Not you? Call Geta on {{supportPhone}}.

@@ -1,0 +1,2 @@
+Payment did not go through
+Order {{orderNumber}} from {{storeName}} is not paid yet. Tap to try again.

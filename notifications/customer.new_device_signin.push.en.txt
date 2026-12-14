@@ -1,0 +1,2 @@
+New sign-in to Geta
+{{device}} signed in at {{signedInAt}} SLST. Not you? Open Account and choose Sign out everywhere.
