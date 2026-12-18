@@ -285,7 +285,7 @@ export function SignInSheet({ then, onDone }: { then?: string | undefined; onDon
   }
 
   return (
-    <Sheet open onOpenChange={(o) => !o && onDone()} title="Sign in to Geta">
+    <Sheet open onOpenChange={(o) => !o && onDone()} title="Sign in or sign up to Geta">
       <p className="mu" style={{ margin: 0 }}>
         Your mobile number is your Geta account. We send a one-time code to confirm it. No password to remember.
       </p>

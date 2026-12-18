@@ -51,7 +51,17 @@ export function Header({ initialLabel }: { initialLabel: string | null }) {
         <Link className="logo" href="/">
           <i aria-hidden="true">g</i>geta<span className="sr-only"> home</span>
         </Link>
-        <button type="button" className="loc" onClick={() => open(signedIn && addresses.data?.length ? { type: 'address' } : { type: 'address-new' })}>
+        <button
+          type="button"
+          className="loc"
+          onClick={() => {
+            if (!signedIn) {
+              open({ type: 'signin', reason: 'Sign in or sign up to set your delivery address' });
+              return;
+            }
+            open(addresses.data?.length ? { type: 'address' } : { type: 'address-new' });
+          }}
+        >
           <Icon name="pin" />
           <span>
             <small>Deliver to</small> <b>{label ?? 'Set your address'}</b>
@@ -106,7 +116,7 @@ export function Header({ initialLabel }: { initialLabel: string | null }) {
           </Link>
         ) : (
           <button type="button" className="btn p" onClick={() => open({ type: 'signin' })}>
-            Sign up
+            Log in / Sign up
           </button>
         )}
       </div>
